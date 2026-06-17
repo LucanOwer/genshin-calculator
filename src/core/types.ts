@@ -27,6 +27,16 @@ export const ELEMENTS: Element[] = [
   "Physical",
 ];
 
+export type WeaponType = "Sword" | "Claymore" | "Polearm" | "Bow" | "Catalyst";
+
+export const WEAPON_TYPES: WeaponType[] = [
+  "Sword",
+  "Claymore",
+  "Polearm",
+  "Bow",
+  "Catalyst",
+];
+
 /**
  * Stat keys the engine understands. This is deliberately small for the energy
  * slice. Damage stats (critRate, dmgBonus, reactionBonus, and so on) get added

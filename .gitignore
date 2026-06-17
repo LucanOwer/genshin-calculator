@@ -11,3 +11,7 @@ dist-ssr
 
 # Tauri (added later)
 src-tauri/target
+
+# Raw portrait sources (large); only optimized public/portraits/ is committed
+portraits-src/*
+!portraits-src/README.md
